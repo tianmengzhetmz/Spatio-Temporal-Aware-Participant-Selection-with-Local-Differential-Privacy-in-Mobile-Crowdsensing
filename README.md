@@ -29,4 +29,4 @@ We propose **STGA‑PDQL**, a novel framework for privacy‑preserving participa
 - **Local Differential Privacy (LDP)** mechanisms to protect participants’ locations,
 - **Deep Q‑Learning (DQN)** to sequentially select participants and maximize long‑term profit under spatio‑temporal coverage constraints.
 
-Experimental results on three real‑world datasets (MCM, GeoLife, T‑Drive) show that STGA‑PDQL outperforms state‑of‑the‑art baselines by 9.5%–18.7% in ST‑WSC and 10.8%–16.9% in net profit.
+Experimental results on three real‑world datasets (MCM, GeoLife, T‑Drive) show that STGA‑PDQL outperforms state‑of‑the‑art baselines by 1.4%–8.5% in ST‑WSC and 6.5%–9.3% in net profit.
